@@ -273,6 +273,13 @@
       "file": "sage-hill-2ac9f90e.webp",
       "sizeBytes": 131416,
       "sha256": "2ac9f90ec4da88a9410b62cdf985acd8127e83126f8aed57807e24d1ba84a364"
+    },
+    {
+      "id": "glasshouse",
+      "name": "Glasshouse",
+      "file": "glasshouse-227a8951.webp",
+      "sizeBytes": 90612,
+      "sha256": "227a8951f7a9e0d2edba812bd1ce2ded74ab233d66f9b878b4f040822ab5c0e2"
     }
   ]
 }
